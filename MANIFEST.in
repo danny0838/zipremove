@@ -1,0 +1,2 @@
+# Keep unittest discovery working from the source distribution.
+include tests/__init__.py
